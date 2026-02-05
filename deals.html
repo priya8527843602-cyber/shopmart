@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<head>
+    <title>Best Deals Today</title>
+    <style> 
+    * {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Arial, sans-serif;
+}
+
+body {
+background-color: #f4f4f4;
+}
+
+header {
+display: flex;
+    justify-content: space-between;
+    align-items: center;
+background: #ff6600;
+color: white;
+text-align: center;
+padding: 30px 20px;
+}
+
+header h1 {
+margin-bottom: 10px;
+}
+.logo {
+    color: #ff6600;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: blue;
+}
+
+.deals-container {
+display: flex;
+justify-content: center;
+gap: 25px;
+padding: 40px;
+size:100%;
+}
+
+.deal-card {
+background: white;
+width: 300px;
+padding: 20px;
+border-radius: 10px;
+box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+}
+
+.deal-card h2 {
+margin-bottom: 10px;
+}
+
+.deal-card p {
+font-size: 14px;
+margin-bottom: 8px;
+color: #555;
+}
+
+.deal-card span {
+font-size: 13px;
+color: #888;
+}
+
+.deal-card a {
+display: block;
+margin-top: 15px;
+text-align: center;
+background: #ff6600;
+color: white;
+text-decoration: none;
+padding: 10px;
+border-radius: 5px;
+}
+
+.deal-card a:hover {
+background: #e65c00;
+}
+
+footer {
+text-align: center;
+padding: 15px;
+background: #111;
+color: white;
+}
+.fixed-footer{
+position:fixed;
+bottom:0;
+left:0;
+width:100%;
+height:60px;
+background-color:#111;
+color:white;
+text-align:center;
+line-height:60px;
+z-index:1000;
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">ShopSmart</div>
+    <h1>🔥 Today’s Best Deals 🔥</h1>
+           <nav>
+            <a href="shopsmart.html">Home</a>
+            <a href="deals.html">Deals</a>
+            <a href="contact page.html">Contact</a>
+             <a href="help.html">Help!</a>
+ <a href="support.html">Offer</a>
+        </nav>
+</header>
+
+<section class="deals-container">
+
+    <div class="deal-card">
+        <h2>📱 Mobile Deals</h2>
+        <p>Up to 40% off on smartphones</p>
+        <span>Platform: Flipkart</span><br>
+        <a href="platform.html">View Deal</a>
+    </div>
+
+    <div class="deal-card">
+        <h2>👗 Fashion Deals</h2>
+        <p>Min 60% off on clothing</p>
+        <span>Platform: Meesho</span><br>
+        <a href="fashion platform.html">View Deal</a>
+    </div>
+
+    <div class="deal-card">
+        <h2>💻 Electronics</h2>
+        <p>Best prices on laptops & gadgets</p>
+        <span>Platform: Amazon</span><br>
+        <a href=" electronic platform.html">View Deal</a>
+    </div>
+
+    <div class="deal-card">
+        <h2>🏠 Home & Kitchen</h2>
+        <p>Daily use items at low prices</p>
+        <span>Platform: Amazon</span><br>
+        <a href="kitchen platform.html">View Deal</a>
+    </div>
+
+
+</section>
+
+<footer class="fixed-footer">
+    <p>© 2026 ShopSmart | Deals updated daily</p>
+</footer>
+
+</body>
+</html>
